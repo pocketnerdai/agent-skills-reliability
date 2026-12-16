@@ -1,0 +1,60 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/on-call-handoff",
+  "slug": "on-call-handoff",
+  "name": "on-call-handoff",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/on-call-handoff/SKILL.md",
+  "description": "Run sustainable on-call rotations and clean shift handoffs so context survives, responders don't burn out, and nothing falls through the cracks.",
+  "when_to_use": "Designing an on-call rotation, doing a shift handoff, reviewing on-call health/load, or when paging volume is hurting the team.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/on-call-handoff/SKILL.md",
+    "bytes": 3511,
+    "bundle_sha256": "sha256:f8657155e0d73385924c5d90bea3c292706dc4c93852ad113e3db09ad80b55e3",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:9f0b42ed9229f06de4cbb4c3b5bb085c39ceedc8462dab258ab6c5e97c44b87d",
+    "bundle_sha256": "sha256:f8657155e0d73385924c5d90bea3c292706dc4c93852ad113e3db09ad80b55e3",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/production-readiness-review",
+  "slug": "production-readiness-review",
+  "name": "production-readiness-review",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/production-readiness-review/SKILL.md",
+  "description": "Gate a service into production (or its first real traffic) with a structured PRR checklist covering reliability, observability, operability, and security basics.",
+  "when_to_use": "Before launching a new service, taking on a service for on-call ownership, a major architecture change, or any \"are we actually ready for prod?\" decision.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/production-readiness-review/SKILL.md",
+    "bytes": 4767,
+    "bundle_sha256": "sha256:1587727190f0eba260f9603d9473c91a9c727c02de7b7ce4eebfc3181e9d5812",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:cbacb487f79c0a25832bd4152bf080b190be3f70c06b97c6959c65bfa8086738",
+    "bundle_sha256": "sha256:1587727190f0eba260f9603d9473c91a9c727c02de7b7ce4eebfc3181e9d5812",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      },
+      {
+        "zone": "Z1",
+        "zone_slug": "repo.workspace",
+        "risk_tier": "T1",
+        "max_calls": 200,
+        "ttl_seconds": 1800
+      }
+    ]
+  }
+}

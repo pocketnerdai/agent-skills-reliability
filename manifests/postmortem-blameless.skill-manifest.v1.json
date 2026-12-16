@@ -1,0 +1,60 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/postmortem-blameless",
+  "slug": "postmortem-blameless",
+  "name": "postmortem-blameless",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/postmortem-blameless/SKILL.md",
+  "description": "Run a blameless postmortem that finds systemic causes and produces tracked, owned action items — not a blame ritual or a doc nobody reads.",
+  "when_to_use": "After any incident worth learning from (any user-facing impact, any near-miss, any \"we got lucky\"). Use once the fire is out — during the fire, use incident-response.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/postmortem-blameless/SKILL.md",
+    "bytes": 3754,
+    "bundle_sha256": "sha256:d3171dff8765145920c65835ccf2f3f488170503f69cbc59b88967700177df0e",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:06de3f2092d1b44646780478ff79887317a82b03960b7298edc89beda0939ebf",
+    "bundle_sha256": "sha256:d3171dff8765145920c65835ccf2f3f488170503f69cbc59b88967700177df0e",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      }
+    ]
+  }
+}

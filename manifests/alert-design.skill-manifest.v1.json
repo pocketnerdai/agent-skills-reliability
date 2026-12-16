@@ -1,0 +1,67 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/alert-design",
+  "slug": "alert-design",
+  "name": "alert-design",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/alert-design/SKILL.md",
+  "description": "Design alerts that page on user-facing symptoms, are always actionable, and don't drown on-call in noise. Symptom-based, not cause-based.",
+  "when_to_use": "Creating or reviewing alerts/monitors, deciding what should page vs. ticket, tuning thresholds, or fighting alert fatigue and pager noise.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/alert-design/SKILL.md",
+    "bytes": 3922,
+    "bundle_sha256": "sha256:9b7ea6af1986c32a764be3c1eac0c140b438960e14fdbbcc4308d8397407d45a",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:195d3c7a33ba7adc6721ac5908b75a924a5210c5eeab55c0907930d1eb4be3a0",
+    "bundle_sha256": "sha256:9b7ea6af1986c32a764be3c1eac0c140b438960e14fdbbcc4308d8397407d45a",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      },
+      {
+        "zone": "Z1",
+        "zone_slug": "repo.workspace",
+        "risk_tier": "T1",
+        "max_calls": 200,
+        "ttl_seconds": 1800
+      }
+    ]
+  }
+}

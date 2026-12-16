@@ -1,0 +1,67 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/agent-production-readiness",
+  "slug": "agent-production-readiness",
+  "name": "agent-production-readiness",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/agent-production-readiness/SKILL.md",
+  "description": "Assess whether an AI agent is safe to run in production — autonomy limits, tool-call blast radius, prompt-injection resistance, observability of agent behavior, and human-in-the-loop controls. SRE discipline applied to non-deterministic systems.",
+  "when_to_use": "Before shipping an AI agent (coding agent, customer-facing bot, autonomous workflow) to production, reviewing an agent's safety posture, or when an agent has access to real tools, data, or money.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/agent-production-readiness/SKILL.md",
+    "bytes": 6086,
+    "bundle_sha256": "sha256:40a271b4e3cfad0b99cc5c61dedb3ab896dac5360ac3a689c5e49463674fcfba",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:1af3142eb614b45bdf45e94739fb6fb71349280919a73b0c27f170067a906956",
+    "bundle_sha256": "sha256:40a271b4e3cfad0b99cc5c61dedb3ab896dac5360ac3a689c5e49463674fcfba",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      },
+      {
+        "zone": "Z1",
+        "zone_slug": "repo.workspace",
+        "risk_tier": "T1",
+        "max_calls": 200,
+        "ttl_seconds": 1800
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/incident-response",
+  "slug": "incident-response",
+  "name": "incident-response",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/incident-response/SKILL.md",
+  "description": "Drive a live production incident from detection to resolution with clear roles, comms, and a bias toward mitigation over root-cause.",
+  "when_to_use": "An active or suspected production incident — elevated error rates, latency, partial/full outage, data integrity concern, or a page that just fired. Use the moment something is \"on fire,\" not afterward (that's postmortem-blameless).",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/incident-response/SKILL.md",
+    "bytes": 3956,
+    "bundle_sha256": "sha256:5971e32108890eac5e368c63a8ef5cc19140b61a4268b223147924638016563a",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:c656070d7a34f62da0c4ce34e918530233baeb943cccd4ca7bea03d5ce034c3c",
+    "bundle_sha256": "sha256:5971e32108890eac5e368c63a8ef5cc19140b61a4268b223147924638016563a",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      }
+    ]
+  }
+}

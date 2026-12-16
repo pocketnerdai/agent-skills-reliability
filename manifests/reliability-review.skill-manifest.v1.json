@@ -1,0 +1,60 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/reliability-review",
+  "slug": "reliability-review",
+  "name": "reliability-review",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/reliability-review/SKILL.md",
+  "description": "Run a recurring reliability review that turns SLOs, incidents, on-call load, and toil into prioritized action — the operational rhythm that keeps reliability from drifting.",
+  "when_to_use": "Establishing or running a weekly/monthly reliability review or service health check, assessing a service's operational health holistically, or deciding where to invest reliability effort next.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/reliability-review/SKILL.md",
+    "bytes": 3854,
+    "bundle_sha256": "sha256:5532196f9e139e7c68616186e1bf8bd3faf24c008da67a22af7d48e3d7d2e1c0",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:e5e49c1490473a6635a4bcc59afc8b13f0f519324b34ab90ee0880ed20441437",
+    "bundle_sha256": "sha256:5532196f9e139e7c68616186e1bf8bd3faf24c008da67a22af7d48e3d7d2e1c0",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      }
+    ]
+  }
+}

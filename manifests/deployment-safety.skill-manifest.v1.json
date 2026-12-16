@@ -1,0 +1,67 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/deployment-safety",
+  "slug": "deployment-safety",
+  "name": "deployment-safety",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/deployment-safety/SKILL.md",
+  "description": "Ship to production safely with progressive delivery — canary/staged rollout, automated rollback, feature flags, and forward-only DB migrations.",
+  "when_to_use": "Designing or reviewing a deployment/release process, planning a risky rollout, setting up canary or feature flags, or after a deploy caused an incident.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/deployment-safety/SKILL.md",
+    "bytes": 4359,
+    "bundle_sha256": "sha256:d39adb18b3366ee9d96fe3fec22c9f16eb808f273e31c6e635d8e83b9b80bf26",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:05c75f17c93c48fa03d9429d29e8c0e86cdd8f25505ed7c4220e17563e7660c7",
+    "bundle_sha256": "sha256:d39adb18b3366ee9d96fe3fec22c9f16eb808f273e31c6e635d8e83b9b80bf26",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      },
+      {
+        "zone": "Z1",
+        "zone_slug": "repo.workspace",
+        "risk_tier": "T1",
+        "max_calls": 200,
+        "ttl_seconds": 1800
+      }
+    ]
+  }
+}

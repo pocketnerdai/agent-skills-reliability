@@ -1,0 +1,67 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/resilience-patterns",
+  "slug": "resilience-patterns",
+  "name": "resilience-patterns",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/resilience-patterns/SKILL.md",
+  "description": "Make a service survive its dependencies failing — timeouts, retries with backoff and jitter, circuit breakers, bulkheads, fallbacks, and graceful degradation.",
+  "when_to_use": "Designing or reviewing how a service calls its dependencies, hardening a call path, diagnosing cascading failures or retry storms, or deciding what happens when a downstream is slow or down.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/resilience-patterns/SKILL.md",
+    "bytes": 4645,
+    "bundle_sha256": "sha256:dfe2f8160aaf972d4421c18d4ca9ac1e0b3a9f9a57fb8a227c5c1575cc94142b",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:cb15d8a025592a0fd7d569210d66bda6c2ec02a67a377918b2ead3985ea6053a",
+    "bundle_sha256": "sha256:dfe2f8160aaf972d4421c18d4ca9ac1e0b3a9f9a57fb8a227c5c1575cc94142b",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      },
+      {
+        "zone": "Z1",
+        "zone_slug": "repo.workspace",
+        "risk_tier": "T1",
+        "max_calls": 200,
+        "ttl_seconds": 1800
+      }
+    ]
+  }
+}

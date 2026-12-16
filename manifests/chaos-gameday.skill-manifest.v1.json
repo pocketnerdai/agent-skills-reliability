@@ -1,0 +1,60 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/chaos-gameday",
+  "slug": "chaos-gameday",
+  "name": "chaos-gameday",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/chaos-gameday/SKILL.md",
+  "description": "Run chaos experiments and game days to find weaknesses before they find you — hypothesis-driven, blast-radius-controlled, with a real abort switch.",
+  "when_to_use": "Planning or running a game day or chaos experiment, validating resilience/failover/runbooks, or building confidence that a system survives the failures you designed it to survive.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/chaos-gameday/SKILL.md",
+    "bytes": 4130,
+    "bundle_sha256": "sha256:f684843c745799d2446aa388d2ed1d24b9f2f666e7403a0f59eff8bace24319e",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:16e750738f46724f5f3e6d64c51a0ad781240a53e234992b191d50e3a881f148",
+    "bundle_sha256": "sha256:f684843c745799d2446aa388d2ed1d24b9f2f666e7403a0f59eff8bace24319e",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/slo-error-budgets",
+  "slug": "slo-error-budgets",
+  "name": "slo-error-budgets",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/slo-error-budgets/SKILL.md",
+  "description": "Define SLIs/SLOs and run an error budget so reliability becomes a number that drives decisions, not a vibe.",
+  "when_to_use": "Setting reliability targets for a service, deciding \"how reliable is reliable enough,\" arbitrating ship-vs-stabilize, or when someone proposes \"100% uptime\" or a number with no measurement behind it.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/slo-error-budgets/SKILL.md",
+    "bytes": 3870,
+    "bundle_sha256": "sha256:899da85852a3e2d97374701b9bdeee0dab17a840ba809feb5116f1a29514c7ee",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:a2fb2523263138f35f666be4ec93feaa2d5df10a7a8c496940d46d44d907552d",
+    "bundle_sha256": "sha256:899da85852a3e2d97374701b9bdeee0dab17a840ba809feb5116f1a29514c7ee",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      }
+    ]
+  }
+}

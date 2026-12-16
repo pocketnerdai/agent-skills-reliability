@@ -1,0 +1,60 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/dora-metrics",
+  "slug": "dora-metrics",
+  "name": "dora-metrics",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/dora-metrics/SKILL.md",
+  "description": "Measure delivery performance with the four DORA metrics correctly — as a balanced pair of throughput and stability, never as a stick to beat teams with.",
+  "when_to_use": "Assessing engineering delivery/reliability health, setting up DORA measurement, interpreting deploy-frequency/lead-time/CFR/MTTR, or pushing back on metric misuse.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/dora-metrics/SKILL.md",
+    "bytes": 3729,
+    "bundle_sha256": "sha256:6e06138402027a954f21ba2c2319231b6ea785820672c61314a53762b22f46be",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:18e62fdfd060845adf7285a88f94902aac3e2b18fa585b72498f40fe33c29002",
+    "bundle_sha256": "sha256:6e06138402027a954f21ba2c2319231b6ea785820672c61314a53762b22f46be",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/observability-instrumentation",
+  "slug": "observability-instrumentation",
+  "name": "observability-instrumentation",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/observability-instrumentation/SKILL.md",
+  "description": "Instrument services so you can answer questions you didn't anticipate — the four golden signals, structured logs, traces, and high-cardinality context done right.",
+  "when_to_use": "Adding or reviewing telemetry (metrics, logs, traces), deciding what to instrument, debugging \"we can't tell what's wrong in prod,\" or setting up observability for a new service.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/observability-instrumentation/SKILL.md",
+    "bytes": 4420,
+    "bundle_sha256": "sha256:185b1c08ed017e03c37cb58410627a13c0b8c66726f309a314773b6f54291456",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:02a1f0712f651e3a869a5ee1fac76ee304091a71d6c999c3e3e654b33dd7d6c8",
+    "bundle_sha256": "sha256:185b1c08ed017e03c37cb58410627a13c0b8c66726f309a314773b6f54291456",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      },
+      {
+        "zone": "Z1",
+        "zone_slug": "repo.workspace",
+        "risk_tier": "T1",
+        "max_calls": 200,
+        "ttl_seconds": 1800
+      }
+    ]
+  }
+}

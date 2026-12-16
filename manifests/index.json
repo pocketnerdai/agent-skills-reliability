@@ -1,0 +1,241 @@
+{
+  "schema": "skill-manifest-index.v1",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "generated_at": "2026-12-16T00:00:00Z",
+  "count": 15,
+  "skills": [
+    {
+      "skill_id": "gcc/agent-production-readiness",
+      "slug": "agent-production-readiness",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/agent-production-readiness.skill-manifest.v1.json",
+      "entry": "skills/agent-production-readiness/SKILL.md",
+      "bundle_sha256": "sha256:40a271b4e3cfad0b99cc5c61dedb3ab896dac5360ac3a689c5e49463674fcfba",
+      "schema_sha256": "sha256:1af3142eb614b45bdf45e94739fb6fb71349280919a73b0c27f170067a906956",
+      "approved_zones": [
+        "Z0",
+        "Z1"
+      ]
+    },
+    {
+      "skill_id": "gcc/alert-design",
+      "slug": "alert-design",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/alert-design.skill-manifest.v1.json",
+      "entry": "skills/alert-design/SKILL.md",
+      "bundle_sha256": "sha256:9b7ea6af1986c32a764be3c1eac0c140b438960e14fdbbcc4308d8397407d45a",
+      "schema_sha256": "sha256:195d3c7a33ba7adc6721ac5908b75a924a5210c5eeab55c0907930d1eb4be3a0",
+      "approved_zones": [
+        "Z0",
+        "Z1"
+      ]
+    },
+    {
+      "skill_id": "gcc/capacity-planning",
+      "slug": "capacity-planning",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/capacity-planning.skill-manifest.v1.json",
+      "entry": "skills/capacity-planning/SKILL.md",
+      "bundle_sha256": "sha256:ea7ce8df9b668ce24fc0fd692a459bf0e151126caf4d8b1d1fad44b424eca1e4",
+      "schema_sha256": "sha256:85810aa8751043824766c9914723c793e6147c0fb40baa8b0b429b2a153ec2ef",
+      "approved_zones": [
+        "Z0"
+      ]
+    },
+    {
+      "skill_id": "gcc/chaos-gameday",
+      "slug": "chaos-gameday",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/chaos-gameday.skill-manifest.v1.json",
+      "entry": "skills/chaos-gameday/SKILL.md",
+      "bundle_sha256": "sha256:f684843c745799d2446aa388d2ed1d24b9f2f666e7403a0f59eff8bace24319e",
+      "schema_sha256": "sha256:16e750738f46724f5f3e6d64c51a0ad781240a53e234992b191d50e3a881f148",
+      "approved_zones": [
+        "Z0"
+      ]
+    },
+    {
+      "skill_id": "gcc/deployment-safety",
+      "slug": "deployment-safety",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/deployment-safety.skill-manifest.v1.json",
+      "entry": "skills/deployment-safety/SKILL.md",
+      "bundle_sha256": "sha256:d39adb18b3366ee9d96fe3fec22c9f16eb808f273e31c6e635d8e83b9b80bf26",
+      "schema_sha256": "sha256:05c75f17c93c48fa03d9429d29e8c0e86cdd8f25505ed7c4220e17563e7660c7",
+      "approved_zones": [
+        "Z0",
+        "Z1"
+      ]
+    },
+    {
+      "skill_id": "gcc/dora-metrics",
+      "slug": "dora-metrics",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/dora-metrics.skill-manifest.v1.json",
+      "entry": "skills/dora-metrics/SKILL.md",
+      "bundle_sha256": "sha256:6e06138402027a954f21ba2c2319231b6ea785820672c61314a53762b22f46be",
+      "schema_sha256": "sha256:18e62fdfd060845adf7285a88f94902aac3e2b18fa585b72498f40fe33c29002",
+      "approved_zones": [
+        "Z0"
+      ]
+    },
+    {
+      "skill_id": "gcc/incident-response",
+      "slug": "incident-response",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/incident-response.skill-manifest.v1.json",
+      "entry": "skills/incident-response/SKILL.md",
+      "bundle_sha256": "sha256:5971e32108890eac5e368c63a8ef5cc19140b61a4268b223147924638016563a",
+      "schema_sha256": "sha256:c656070d7a34f62da0c4ce34e918530233baeb943cccd4ca7bea03d5ce034c3c",
+      "approved_zones": [
+        "Z0"
+      ]
+    },
+    {
+      "skill_id": "gcc/observability-instrumentation",
+      "slug": "observability-instrumentation",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/observability-instrumentation.skill-manifest.v1.json",
+      "entry": "skills/observability-instrumentation/SKILL.md",
+      "bundle_sha256": "sha256:185b1c08ed017e03c37cb58410627a13c0b8c66726f309a314773b6f54291456",
+      "schema_sha256": "sha256:02a1f0712f651e3a869a5ee1fac76ee304091a71d6c999c3e3e654b33dd7d6c8",
+      "approved_zones": [
+        "Z0",
+        "Z1"
+      ]
+    },
+    {
+      "skill_id": "gcc/on-call-handoff",
+      "slug": "on-call-handoff",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/on-call-handoff.skill-manifest.v1.json",
+      "entry": "skills/on-call-handoff/SKILL.md",
+      "bundle_sha256": "sha256:f8657155e0d73385924c5d90bea3c292706dc4c93852ad113e3db09ad80b55e3",
+      "schema_sha256": "sha256:9f0b42ed9229f06de4cbb4c3b5bb085c39ceedc8462dab258ab6c5e97c44b87d",
+      "approved_zones": [
+        "Z0"
+      ]
+    },
+    {
+      "skill_id": "gcc/postmortem-blameless",
+      "slug": "postmortem-blameless",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/postmortem-blameless.skill-manifest.v1.json",
+      "entry": "skills/postmortem-blameless/SKILL.md",
+      "bundle_sha256": "sha256:d3171dff8765145920c65835ccf2f3f488170503f69cbc59b88967700177df0e",
+      "schema_sha256": "sha256:06de3f2092d1b44646780478ff79887317a82b03960b7298edc89beda0939ebf",
+      "approved_zones": [
+        "Z0"
+      ]
+    },
+    {
+      "skill_id": "gcc/production-readiness-review",
+      "slug": "production-readiness-review",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/production-readiness-review.skill-manifest.v1.json",
+      "entry": "skills/production-readiness-review/SKILL.md",
+      "bundle_sha256": "sha256:1587727190f0eba260f9603d9473c91a9c727c02de7b7ce4eebfc3181e9d5812",
+      "schema_sha256": "sha256:cbacb487f79c0a25832bd4152bf080b190be3f70c06b97c6959c65bfa8086738",
+      "approved_zones": [
+        "Z0",
+        "Z1"
+      ]
+    },
+    {
+      "skill_id": "gcc/reliability-review",
+      "slug": "reliability-review",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/reliability-review.skill-manifest.v1.json",
+      "entry": "skills/reliability-review/SKILL.md",
+      "bundle_sha256": "sha256:5532196f9e139e7c68616186e1bf8bd3faf24c008da67a22af7d48e3d7d2e1c0",
+      "schema_sha256": "sha256:e5e49c1490473a6635a4bcc59afc8b13f0f519324b34ab90ee0880ed20441437",
+      "approved_zones": [
+        "Z0"
+      ]
+    },
+    {
+      "skill_id": "gcc/resilience-patterns",
+      "slug": "resilience-patterns",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/resilience-patterns.skill-manifest.v1.json",
+      "entry": "skills/resilience-patterns/SKILL.md",
+      "bundle_sha256": "sha256:dfe2f8160aaf972d4421c18d4ca9ac1e0b3a9f9a57fb8a227c5c1575cc94142b",
+      "schema_sha256": "sha256:cb15d8a025592a0fd7d569210d66bda6c2ec02a67a377918b2ead3985ea6053a",
+      "approved_zones": [
+        "Z0",
+        "Z1"
+      ]
+    },
+    {
+      "skill_id": "gcc/runbook-authoring",
+      "slug": "runbook-authoring",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/runbook-authoring.skill-manifest.v1.json",
+      "entry": "skills/runbook-authoring/SKILL.md",
+      "bundle_sha256": "sha256:ed62dffa633de7ea01ca3d3bd918b8fc1110a8e9d6b4971276aa63c35613eca5",
+      "schema_sha256": "sha256:9b8d44bda9ec9f989700d0c970a14e95d2fa2e4244bfb8dcd72800ee80779e86",
+      "approved_zones": [
+        "Z0",
+        "Z1"
+      ]
+    },
+    {
+      "skill_id": "gcc/slo-error-budgets",
+      "slug": "slo-error-budgets",
+      "version": "1.0.0",
+      "publication_mode": "open",
+      "trust_badge": "verified_open",
+      "runtime_class": "local_open",
+      "manifest_path": "manifests/slo-error-budgets.skill-manifest.v1.json",
+      "entry": "skills/slo-error-budgets/SKILL.md",
+      "bundle_sha256": "sha256:899da85852a3e2d97374701b9bdeee0dab17a840ba809feb5116f1a29514c7ee",
+      "schema_sha256": "sha256:a2fb2523263138f35f666be4ec93feaa2d5df10a7a8c496940d46d44d907552d",
+      "approved_zones": [
+        "Z0"
+      ]
+    }
+  ]
+}

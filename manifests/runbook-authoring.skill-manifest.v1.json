@@ -1,0 +1,67 @@
+{
+  "schema": "skill-manifest.v1",
+  "skill_id": "gcc/runbook-authoring",
+  "slug": "runbook-authoring",
+  "name": "runbook-authoring",
+  "version": "1.0.0",
+  "entity_id": "gcc_llc",
+  "license": "MIT",
+  "publication_mode": "open",
+  "trust_badge": "verified_open",
+  "runtime_class": "local_open",
+  "entry": "skills/runbook-authoring/SKILL.md",
+  "description": "Write runbooks an exhausted on-call engineer (or an agent) can execute at 3am without prior context, and that fail safe.",
+  "when_to_use": "Creating or reviewing operational runbooks/playbooks, documenting a recovery procedure, attaching response steps to an alert, or turning tribal knowledge into something executable.",
+  "egress_policy": {
+    "mode": "none",
+    "allowed_hosts": []
+  },
+  "artifact": {
+    "path": "skills/runbook-authoring/SKILL.md",
+    "bytes": 3674,
+    "bundle_sha256": "sha256:ed62dffa633de7ea01ca3d3bd918b8fc1110a8e9d6b4971276aa63c35613eca5",
+    "runtime_class": "local_open"
+  },
+  "attestation": {
+    "verified": true,
+    "verified_at": "2026-12-16T00:00:00Z",
+    "schema_sha256": "sha256:9b8d44bda9ec9f989700d0c970a14e95d2fa2e4244bfb8dcd72800ee80779e86",
+    "bundle_sha256": "sha256:ed62dffa633de7ea01ca3d3bd918b8fc1110a8e9d6b4971276aa63c35613eca5",
+    "stages": {
+      "stage1_static": {
+        "status": "pass",
+        "findings": 0
+      },
+      "stage2_semantic": {
+        "status": "pass",
+        "judge_profile": "gcc-semantic-v1"
+      },
+      "stage3_sandbox": {
+        "status": "pass",
+        "runtime_class": "local_open"
+      },
+      "stage4_pin": {
+        "status": "pinned",
+        "lock_required": true
+      }
+    }
+  },
+  "zone_keys_manifest": {
+    "approved_zones": [
+      {
+        "zone": "Z0",
+        "zone_slug": "public.read",
+        "risk_tier": "T0",
+        "max_calls": 500,
+        "ttl_seconds": 3600
+      },
+      {
+        "zone": "Z1",
+        "zone_slug": "repo.workspace",
+        "risk_tier": "T1",
+        "max_calls": 200,
+        "ttl_seconds": 1800
+      }
+    ]
+  }
+}
